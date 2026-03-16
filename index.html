@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Murder Town</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="menu">
+
+<h1>Murder Town</h1>
+
+<button onclick="newGame()">New Game</button>
+
+<button onclick="loadGame(1)">Save 1</button>
+<button onclick="loadGame(2)">Save 2</button>
+<button onclick="loadGame(3)">Save 3</button>
+
+</div>
+
+<div id="hud">
+
+<div id="dialogue"></div>
+
+<div id="notebook"></div>
+
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<script src="saveSystem.js"></script>
+<script src="notebook.js"></script>
+<script src="ai.js"></script>
+<script src="npcSystem.js"></script>
+<script src="world.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
